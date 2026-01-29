@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEFORA Formation - Centre de Formation Professionnelle à Cotonou</title>
+    <meta name="description" content="CEFORA Formation - École de formation technique et professionnelle à Cotonou, Bénin. Découvrez nos filières d'avenir et lancez votre carrière.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="logo-text">CEFORA</span>
+                <span class="logo-sub">FORMATION</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#accueil" class="nav__link active">Accueil</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#apropos" class="nav__link">À Propos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#filieres" class="nav__link">Filières</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#equipe" class="nav__link">Équipe</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="nav__actions">
+                <a href="#inscription" class="btn btn--primary">Inscription</a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="accueil">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <span class="hero__badge">Centre de Formation Professionnelle</span>
+                    <h1 class="hero__title">
+                        Votre parcours <span class="text-gradient">professionnel</span> commence avec nous
+                    </h1>
+                    <p class="hero__description">
+                        CEFORA Formation est une école de formation technique et professionnelle située à Cotonou.
+                        Nous préparons les leaders de demain avec des formations pratiques et certifiantes.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#apropos" class="btn btn--primary btn--lg">
+                            En savoir plus
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#filieres" class="btn btn--outline btn--lg">Nos Filières</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__image-wrapper">
+                        <div class="hero__shape hero__shape--1"></div>
+                        <div class="hero__shape hero__shape--2"></div>
+                        <div class="hero__illustration">
+                            <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="200" cy="200" r="180" fill="url(#grad1)" opacity="0.1"/>
+                                <circle cx="200" cy="200" r="140" fill="url(#grad1)" opacity="0.15"/>
+                                <circle cx="200" cy="200" r="100" fill="url(#grad1)" opacity="0.2"/>
+                                <!-- Book icon -->
+                                <path d="M140 140 L200 120 L260 140 L260 280 L200 260 L140 280 Z" fill="#4F46E5" opacity="0.9"/>
+                                <path d="M200 120 L200 260" stroke="white" stroke-width="2"/>
+                                <path d="M160 160 L190 155" stroke="white" stroke-width="2" opacity="0.7"/>
+                                <path d="M160 180 L190 175" stroke="white" stroke-width="2" opacity="0.7"/>
+                                <path d="M160 200 L190 195" stroke="white" stroke-width="2" opacity="0.7"/>
+                                <path d="M210 155 L240 160" stroke="white" stroke-width="2" opacity="0.7"/>
+                                <path d="M210 175 L240 180" stroke="white" stroke-width="2" opacity="0.7"/>
+                                <path d="M210 195 L240 200" stroke="white" stroke-width="2" opacity="0.7"/>
+                                <!-- Graduation cap -->
+                                <path d="M200 80 L250 100 L200 120 L150 100 Z" fill="#232C64"/>
+                                <rect x="195" y="75" width="10" height="15" fill="#232C64"/>
+                                <circle cx="200" cy="70" r="8" fill="#F59E0B"/>
+                                <defs>
+                                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4F46E5"/>
+                                        <stop offset="100%" style="stop-color:#7C3AED"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats__grid">
+                    <div class="stat">
+                        <span class="stat__number" data-target="500">0</span>
+                        <span class="stat__label">Étudiants Diplômés</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-target="12">0</span>
+                        <span class="stat__label">Filières Disponibles</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-target="25">0</span>
+                        <span class="stat__label">Formateurs Qualifiés</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-target="10">0</span>
+                        <span class="stat__label">Années d'Expérience</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="apropos">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <span class="section__badge">Qui sommes-nous ?</span>
+                        <h2 class="section__title">Une formation d'excellence pour votre avenir</h2>
+                        <p class="about__description">
+                            CEFORA Formation est une école de formation technique et professionnelle située à
+                            <strong>Cotonou, Agla Hlazounto</strong>. Notre mission est de former des professionnels
+                            compétents et immédiatement opérationnels sur le marché de l'emploi.
+                        </p>
+                        <div class="about__features">
+                            <div class="about__feature">
+                                <div class="about__feature-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Filières d'Avenir</h4>
+                                    <p>Des formations adaptées aux besoins du marché</p>
+                                </div>
+                            </div>
+                            <div class="about__feature">
+                                <div class="about__feature-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Stages Obligatoires</h4>
+                                    <p>Expérience pratique en entreprise garantie</p>
+                                </div>
+                            </div>
+                            <div class="about__feature">
+                                <div class="about__feature-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Employabilité</h4>
+                                    <p>Accompagnement vers l'insertion professionnelle</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__image">
+                        <div class="about__image-wrapper">
+                            <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="50" y="50" width="300" height="300" rx="20" fill="#F3F4F6"/>
+                                <rect x="80" y="100" width="240" height="180" rx="10" fill="white" stroke="#E5E7EB" stroke-width="2"/>
+                                <!-- Students illustration -->
+                                <circle cx="150" cy="180" r="30" fill="#4F46E5" opacity="0.2"/>
+                                <circle cx="150" cy="170" r="15" fill="#4F46E5"/>
+                                <path d="M120 220 Q150 200 180 220" fill="#4F46E5"/>
+
+                                <circle cx="250" cy="180" r="30" fill="#7C3AED" opacity="0.2"/>
+                                <circle cx="250" cy="170" r="15" fill="#7C3AED"/>
+                                <path d="M220 220 Q250 200 280 220" fill="#7C3AED"/>
+
+                                <circle cx="200" cy="150" r="30" fill="#232C64" opacity="0.2"/>
+                                <circle cx="200" cy="140" r="15" fill="#232C64"/>
+                                <path d="M170 190 Q200 170 230 190" fill="#232C64"/>
+
+                                <!-- Desk -->
+                                <rect x="100" y="250" width="200" height="10" rx="2" fill="#232C64"/>
+                                <rect x="120" y="260" width="10" height="30" fill="#232C64"/>
+                                <rect x="270" y="260" width="10" height="30" fill="#232C64"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="features">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__badge">Nos Avantages</span>
+                    <h2 class="section__title">Pourquoi Choisir CEFORA ?</h2>
+                    <p class="section__subtitle">Nous offrons une formation de qualité avec des avantages uniques</p>
+                </div>
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                <path d="M12 6v7l4-2-4-2"></path>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Diplôme d'État</h3>
+                        <p class="feature-card__description">
+                            Obtenez un diplôme reconnu par l'État béninois, valorisé sur le marché de l'emploi national et international.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Horaires Flexibles</h3>
+                        <p class="feature-card__description">
+                            Cours organisés en demi-journée pour vous permettre de concilier formation et autres activités.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Personnel Qualifié</h3>
+                        <p class="feature-card__description">
+                            Une équipe de formateurs expérimentés et passionnés, experts dans leurs domaines respectifs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formations Section -->
+        <section class="formations" id="filieres">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__badge">Nos Formations</span>
+                    <h2 class="section__title">Découvrez nos Filières</h2>
+                    <p class="section__subtitle">Des formations professionnelles adaptées aux métiers de demain</p>
+                </div>
+                <div class="formations__grid">
+                    <div class="formation-card">
+                        <div class="formation-card__image">
+                            <svg viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#EEF2FF"/>
+                                <rect x="50" y="40" width="200" height="120" rx="8" fill="white" stroke="#C7D2FE" stroke-width="2"/>
+                                <circle cx="100" cy="80" r="20" fill="#4F46E5"/>
+                                <rect x="130" y="70" width="100" height="8" rx="4" fill="#E5E7EB"/>
+                                <rect x="130" y="85" width="70" height="6" rx="3" fill="#E5E7EB"/>
+                                <rect x="70" y="115" width="160" height="30" rx="6" fill="#4F46E5" opacity="0.1"/>
+                                <path d="M90 130 L110 130 M120 130 L200 130" stroke="#4F46E5" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="formation-card__content">
+                            <span class="formation-card__category">Digital</span>
+                            <h3 class="formation-card__title">Marketing Digital & Community Management</h3>
+                            <p class="formation-card__description">
+                                Apprenez à gérer la présence en ligne des entreprises, créer des stratégies marketing et promouvoir des marques sur les réseaux sociaux.
+                            </p>
+                            <a href="#" class="formation-card__link">
+                                En savoir plus
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="formation-card">
+                        <div class="formation-card__image">
+                            <svg viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#FEF3C7"/>
+                                <rect x="80" y="60" width="140" height="100" fill="#F59E0B" opacity="0.2"/>
+                                <path d="M100 160 L150 100 L200 160" stroke="#D97706" stroke-width="4" fill="none"/>
+                                <rect x="130" y="80" width="40" height="80" fill="#D97706"/>
+                                <circle cx="150" cy="60" r="15" fill="#F59E0B"/>
+                                <path d="M70 160 L230 160" stroke="#D97706" stroke-width="4"/>
+                            </svg>
+                        </div>
+                        <div class="formation-card__content">
+                            <span class="formation-card__category">Industrie</span>
+                            <h3 class="formation-card__title">Soudure & Construction Métallique</h3>
+                            <p class="formation-card__description">
+                                Maîtrisez les techniques de soudure et apprenez à assembler et façonner des structures métalliques pour l'industrie.
+                            </p>
+                            <a href="#" class="formation-card__link">
+                                En savoir plus
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="formation-card">
+                        <div class="formation-card__image">
+                            <svg viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#ECFDF5"/>
+                                <rect x="60" y="50" width="180" height="100" rx="5" fill="white" stroke="#A7F3D0" stroke-width="2"/>
+                                <rect x="80" y="70" width="60" height="60" fill="#10B981" opacity="0.2"/>
+                                <path d="M90 100 L100 90 L110 100 L130 80" stroke="#059669" stroke-width="3" fill="none"/>
+                                <rect x="160" y="75" width="60" height="8" rx="2" fill="#D1FAE5"/>
+                                <rect x="160" y="90" width="50" height="6" rx="2" fill="#D1FAE5"/>
+                                <rect x="160" y="105" width="55" height="6" rx="2" fill="#D1FAE5"/>
+                                <rect x="160" y="120" width="40" height="6" rx="2" fill="#D1FAE5"/>
+                            </svg>
+                        </div>
+                        <div class="formation-card__content">
+                            <span class="formation-card__category">Gestion</span>
+                            <h3 class="formation-card__title">Comptabilité & Gestion Administrative</h3>
+                            <p class="formation-card__description">
+                                Formez-vous à la gestion des finances d'entreprise, la comptabilité et assurez la conformité fiscale.
+                            </p>
+                            <a href="#" class="formation-card__link">
+                                En savoir plus
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="formation-card">
+                        <div class="formation-card__image">
+                            <svg viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#FDF2F8"/>
+                                <circle cx="150" cy="100" r="60" fill="#EC4899" opacity="0.1"/>
+                                <path d="M120 100 C120 70, 180 70, 180 100 C180 130, 120 130, 120 100" fill="#EC4899" opacity="0.3"/>
+                                <circle cx="150" cy="80" r="20" fill="#DB2777"/>
+                                <rect x="140" y="105" width="20" height="40" rx="5" fill="#DB2777"/>
+                            </svg>
+                        </div>
+                        <div class="formation-card__content">
+                            <span class="formation-card__category">Santé</span>
+                            <h3 class="formation-card__title">Paramédicale & Sociale</h3>
+                            <p class="formation-card__description">
+                                Préparez-vous aux métiers de la santé et du social avec une formation pratique et humaine.
+                            </p>
+                            <a href="#" class="formation-card__link">
+                                En savoir plus
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="formation-card">
+                        <div class="formation-card__image">
+                            <svg viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#F5F3FF"/>
+                                <rect x="80" y="60" width="50" height="80" rx="5" fill="#8B5CF6"/>
+                                <rect x="140" y="40" width="50" height="100" rx="5" fill="#7C3AED"/>
+                                <rect x="200" y="80" width="40" height="60" rx="5" fill="#A78BFA"/>
+                                <rect x="70" y="145" width="180" height="10" rx="3" fill="#DDD6FE"/>
+                            </svg>
+                        </div>
+                        <div class="formation-card__content">
+                            <span class="formation-card__category">Informatique</span>
+                            <h3 class="formation-card__title">Génie Informatique</h3>
+                            <p class="formation-card__description">
+                                Développez vos compétences en programmation, réseaux et systèmes informatiques pour les métiers du numérique.
+                            </p>
+                            <a href="#" class="formation-card__link">
+                                En savoir plus
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="formation-card">
+                        <div class="formation-card__image">
+                            <svg viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="200" fill="#FFF7ED"/>
+                                <rect x="100" y="40" width="100" height="70" rx="10" fill="#F97316" opacity="0.2"/>
+                                <rect x="80" y="120" width="140" height="40" rx="5" fill="#EA580C"/>
+                                <circle cx="120" cy="75" r="15" fill="#FDBA74"/>
+                                <circle cx="180" cy="75" r="15" fill="#FDBA74"/>
+                                <rect x="140" y="60" width="20" height="30" rx="3" fill="#F97316"/>
+                            </svg>
+                        </div>
+                        <div class="formation-card__content">
+                            <span class="formation-card__category">Hôtellerie</span>
+                            <h3 class="formation-card__title">Industrie Hôtelière</h3>
+                            <p class="formation-card__description">
+                                Formez-vous aux métiers de l'hôtellerie et de la restauration avec des compétences pratiques recherchées.
+                            </p>
+                            <a href="#" class="formation-card__link">
+                                En savoir plus
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__more">
+                    <p>Et bien d'autres filières : <strong>Beauté & Mode</strong>, <strong>Design & Audiovisuel</strong>, <strong>Électricité & Bâtiment</strong>...</p>
+                    <a href="#contact" class="btn btn--primary">Contactez-nous pour plus d'informations</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team" id="equipe">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__badge">Notre Équipe</span>
+                    <h2 class="section__title">L'Équipe Administrative</h2>
+                    <p class="section__subtitle">Des professionnels dévoués à votre réussite</p>
+                </div>
+                <div class="team__grid">
+                    <div class="team-card">
+                        <div class="team-card__avatar">
+                            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="50" fill="#E0E7FF"/>
+                                <circle cx="50" cy="40" r="18" fill="#4F46E5"/>
+                                <path d="M20 95 C20 70, 80 70, 80 95" fill="#4F46E5"/>
+                            </svg>
+                        </div>
+                        <h3 class="team-card__name">Alain Serge HOUNDODE</h3>
+                        <p class="team-card__role">CEO & Fondateur</p>
+                        <div class="team-card__links">
+                            <a href="tel:+22963212116" class="team-card__link" title="Téléphone">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/22963212116" class="team-card__link" title="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-card__avatar">
+                            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="50" fill="#DDD6FE"/>
+                                <circle cx="50" cy="40" r="18" fill="#7C3AED"/>
+                                <path d="M20 95 C20 70, 80 70, 80 95" fill="#7C3AED"/>
+                            </svg>
+                        </div>
+                        <h3 class="team-card__name">Roland Boris BALLO</h3>
+                        <p class="team-card__role">Directeur des Études</p>
+                        <div class="team-card__links">
+                            <a href="tel:+22959787868" class="team-card__link" title="Téléphone">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/22959787868" class="team-card__link" title="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-card__avatar">
+                            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="50" fill="#FBCFE8"/>
+                                <circle cx="50" cy="40" r="18" fill="#EC4899"/>
+                                <path d="M20 95 C20 70, 80 70, 80 95" fill="#EC4899"/>
+                            </svg>
+                        </div>
+                        <h3 class="team-card__name">Anne-Marie PADONOU</h3>
+                        <p class="team-card__role">Secrétaire Générale</p>
+                        <div class="team-card__links">
+                            <a href="tel:+22963212116" class="team-card__link" title="Téléphone">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/22963212116" class="team-card__link" title="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-card__avatar">
+                            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="50" fill="#D1FAE5"/>
+                                <circle cx="50" cy="40" r="18" fill="#10B981"/>
+                                <path d="M20 95 C20 70, 80 70, 80 95" fill="#10B981"/>
+                            </svg>
+                        </div>
+                        <h3 class="team-card__name">Hermann-Ulrich HOUNNOUVI</h3>
+                        <p class="team-card__role">Chargé de la Communication</p>
+                        <div class="team-card__links">
+                            <a href="tel:+22963212116" class="team-card__link" title="Téléphone">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/22963212116" class="team-card__link" title="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta" id="inscription">
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Prêt à lancer votre carrière ?</h2>
+                    <p class="cta__description">
+                        Inscrivez-vous dès maintenant et rejoignez notre communauté d'apprenants.
+                        Les inscriptions sont ouvertes pour la prochaine rentrée.
+                    </p>
+                    <div class="cta__buttons">
+                        <a href="#contact" class="btn btn--white btn--lg">
+                            S'inscrire maintenant
+                        </a>
+                        <a href="tel:+22963212116" class="btn btn--outline-white btn--lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            Appelez-nous
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__badge">Contact</span>
+                    <h2 class="section__title">Contactez-nous</h2>
+                    <p class="section__subtitle">Nous sommes là pour répondre à toutes vos questions</p>
+                </div>
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>Cotonou, Agla Hlazounto<br>Immeuble carrelé face station JNP</p>
+                            </div>
+                        </div>
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+229 63 21 21 16<br>+229 59 78 78 68</p>
+                            </div>
+                        </div>
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>cscefora@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact__social">
+                            <h4>Suivez-nous</h4>
+                            <div class="contact__social-links">
+                                <a href="https://facebook.com/ceforaformation" class="contact__social-link" title="Facebook">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                    </svg>
+                                </a>
+                                <a href="https://wa.me/22963212116" class="contact__social-link" title="WhatsApp">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                    </svg>
+                                </a>
+                                <a href="mailto:cscefora@gmail.com" class="contact__social-link" title="Email">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact__form-wrapper">
+                        <form class="contact__form" id="contact-form">
+                            <div class="form__group">
+                                <label for="name" class="form__label">Nom complet</label>
+                                <input type="text" id="name" name="name" class="form__input" placeholder="Votre nom" required>
+                            </div>
+                            <div class="form__group">
+                                <label for="email" class="form__label">Email</label>
+                                <input type="email" id="email" name="email" class="form__input" placeholder="votre@email.com" required>
+                            </div>
+                            <div class="form__group">
+                                <label for="phone" class="form__label">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" class="form__input" placeholder="+229 XX XX XX XX">
+                            </div>
+                            <div class="form__group">
+                                <label for="subject" class="form__label">Filière d'intérêt</label>
+                                <select id="subject" name="subject" class="form__input">
+                                    <option value="">Sélectionnez une filière</option>
+                                    <option value="marketing">Marketing Digital & Community Management</option>
+                                    <option value="soudure">Soudure & Construction Métallique</option>
+                                    <option value="comptabilite">Comptabilité & Gestion Administrative</option>
+                                    <option value="paramedical">Paramédicale & Sociale</option>
+                                    <option value="informatique">Génie Informatique</option>
+                                    <option value="hotellerie">Industrie Hôtelière</option>
+                                    <option value="beaute">Beauté & Mode</option>
+                                    <option value="design">Design & Audiovisuel</option>
+                                    <option value="electricite">Électricité & Bâtiment</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+                            <div class="form__group">
+                                <label for="message" class="form__label">Message</label>
+                                <textarea id="message" name="message" class="form__input form__textarea" placeholder="Votre message..." rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--lg btn--full">
+                                Envoyer le message
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <span class="logo-text">CEFORA</span>
+                        <span class="logo-sub">FORMATION</span>
+                    </a>
+                    <p class="footer__description">
+                        Centre de formation professionnelle à Cotonou. Nous formons les professionnels de demain avec excellence et passion.
+                    </p>
+                </div>
+                <div class="footer__links">
+                    <h4 class="footer__title">Navigation</h4>
+                    <ul class="footer__list">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À Propos</a></li>
+                        <li><a href="#filieres">Filières</a></li>
+                        <li><a href="#equipe">Équipe</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4 class="footer__title">Filières</h4>
+                    <ul class="footer__list">
+                        <li><a href="#">Marketing Digital</a></li>
+                        <li><a href="#">Génie Informatique</a></li>
+                        <li><a href="#">Comptabilité</a></li>
+                        <li><a href="#">Industrie Hôtelière</a></li>
+                        <li><a href="#">Beauté & Mode</a></li>
+                    </ul>
+                </div>
+                <div class="footer__contact">
+                    <h4 class="footer__title">Contact</h4>
+                    <p>Cotonou, Agla Hlazounto</p>
+                    <p>+229 63 21 21 16</p>
+                    <p>cscefora@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 CEFORA Formation. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
